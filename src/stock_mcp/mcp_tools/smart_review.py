@@ -105,7 +105,7 @@ def register_smart_review_tools(app: FastMCP, data_source: FinancialDataInterfac
                 table_data.append(formatted_item)
             
             # 格式化为Markdown表格
-            result = f"**{control_data[-1]["SECURITY_NAME_ABBR"]}股票主力控盘数据**\n\n"
+            result = f"**{control_data[-1]['SECURITY_NAME_ABBR']}股票主力控盘数据**\n\n"
             result += format_list_to_markdown_table(table_data)
             result += "\n点评："
             result += f"\n机构参与度为{control_data[-1]['ORG_PARTICIPATE'] * 100:.2f}%，属于{control_data[-1]['PARTICIPATE_TYPE_CN']}"
